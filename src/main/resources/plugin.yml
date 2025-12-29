@@ -1,0 +1,9 @@
+name: ForeignEssentials
+version: '1.0'
+main: com.anonymouslyfast.foreignEssentials.ForeignEssentials
+api-version: '1.21'
+prefix: ForeignEssentials
+load: STARTUP
+authors: [ AnonymouslyFast ]
+description: Essential commands and events for ForeignMines
+website: anonymouslyfast.com
