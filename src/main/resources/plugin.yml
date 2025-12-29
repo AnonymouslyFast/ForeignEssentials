@@ -7,3 +7,6 @@ load: STARTUP
 authors: [ AnonymouslyFast ]
 description: Essential commands and events for ForeignMines
 website: anonymouslyfast.com
+depend:
+  - ForeignCore
+  - CommandAPI
